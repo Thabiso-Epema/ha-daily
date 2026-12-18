@@ -48,4 +48,4 @@ Cache Storage API: Manages a self-cleaning audio cache for offline playback.
 4.  **Build for Production (GitHub Pages / Pi):** npm run build
 
 ---
-*Created by carefulCamel61097*
+*Created by Thabiso-Epema*
