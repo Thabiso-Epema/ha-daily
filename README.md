@@ -3,7 +3,7 @@
 **Ha-Daily** (from the Thai word Ha meaning Five) is a minimalist, installable Progressive Web App (PWA) built for the "slow and steady" language learner. It focuses on mastering the 1,000 most common Thai words (based on movie subtitles) by unlocking exactly 5 words per day with built-in review cycles.
 
 ## 🔗 Live App
-**Use it now → https://carefulcamel61097.github.io/ha-daily/**
+**Use it now → https://thabiso-epema.github.io/ha-daily/**
 
 It's an installable PWA — add it to your home screen to use it like a native app (it works offline once installed):
 * **iPhone / iPad (Safari):** tap **Share** → **Add to Home Screen**.
@@ -42,7 +42,7 @@ Cache Storage API: Manages a self-cleaning audio cache for offline playback.
 * **Toggle English:** Hide translations to test your memory.
 
 ## 🚀 Installation & Setup
-1.  **Clone the Repo:** git clone https://github.com/carefulCamel61097/ha-daily.git
+1.  **Clone the Repo:** git clone https://github.com/Thabiso-Epema/ha-daily.git
 2.  **Install Dependencies:** npm install
 3.  **Run Development Server:** npm run dev
 4.  **Build for Production (GitHub Pages / Pi):** npm run build
